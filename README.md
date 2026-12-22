@@ -1,83 +1,137 @@
-
 # Hi, I'm Mahisha K 👋
 
-🎓 **B.Tech Information Technology Student**  
-📍 Chennai, Tamil Nadu
+**B.Tech Information Technology student · St. Joseph's College of Engineering, Chennai**  
+Generative AI · Web Development · Cloud Computing
 
-I'm an Information Technology student passionate about **Software Development, Data Structures & Algorithms, Web Development, and Cloud Computing**.
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff8fcf?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahisha-portfolio.onrender.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MahishaKannan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahisha-kannan-b86954381/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Mahisha2007/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahishakannan2007@gmail.com)
 
-I enjoy learning new technologies, solving programming problems, and building practical projects to strengthen my technical and problem-solving skills.
+---
 
-## 💻 Technical Skills
+## 👩‍💻 About Me
 
-- **Programming:** Java, Python, C, C++
-- **Web Development:** HTML, CSS, JavaScript
-- **Databases:** MySQL, MongoDB
-- **Core CS:** DSA, OOP, DBMS, Operating Systems, Computer Networks, Cloud Computing
-- **Tools:** Git, GitHub, VS Code, QGIS, Canva
+I'm an Information Technology student based in **Chennai, Tamil Nadu**, with a CGPA of **9.20**. I work with Java, Python, C++, data structures and databases, and I've gained hands-on experience in web development, cloud computing and Generative AI through internships and projects.
+
+I enjoy turning ideas into practical solutions, solving programming problems, and working with people, from organising activities to collaborating on projects.
+
+---
+
+## 🌐 Featured: My Portfolio
+
+A full-stack personal portfolio with an interactive 3D experience.
+
+- Interactive 3D hero scene and scroll-driven animations
+- All content served from a single source through a Node.js / Express API
+- Working contact form that delivers messages by email
+
+**Tech:** React · Three.js · GSAP · Vite · Node.js · Express
+
+🔗 **Live site:** [mahisha-portfolio.onrender.com](https://mahisha-portfolio.onrender.com)  
+💻 **Source code:** [github.com/MahishaKannan/portfolio](https://github.com/MahishaKannan/portfolio)
+
+---
+
+## 💼 Experience
+
+### Generative AI Intern — Wyntrix Innovations OPC Private Limited
+📅 Dec 10 – 25, 2026
+
+- Developed Resumeora, an AI-powered resume and cover letter generation platform using Python, Streamlit and Google Gemini API.
+- Implemented AI-powered resume optimization, ATS analysis, job matching, cover letter generation and interview preparation features.
+- Built modular application components with secure API key management, input validation and automated testing.
+
+### Cloud Computing Intern — BIG-SI-BUCKS Innovation Pvt. Ltd.
+📅 Jun 2025
+
+- Configured virtual machines, cloud storage and virtual networks across 10 hands-on cloud labs.
+- Deployed and tested 15 sample applications on cloud instances, applying scalability and access-control concepts.
+- Earned the Cloud Computing certification, scoring 90% in the final assessment.
+
+---
 
 ## 🚀 Projects
 
-### 🛡️ ABHAYA – Women Safety Web Application
+### 📄 Resumeora — AI Resume & Cover Letter Generator
+**Tech:** Python · Streamlit · Google Gemini API · HTML/CSS · pytest
 
-A women safety web application designed with features such as:
+- Built and deployed a Generative AI career platform featuring resume building, AI cover letters, ATS analysis, job matching and interview coaching.
+- Integrated Google Gemini API with prompt-engineered workflows and a custom fact-checker to prevent AI-generated false information.
+- Developed a modular application with secure API key management, resume importing and PDF/Word exports.
 
-- One-tap SOS alerts
-- Fake mode
-- Secret code activation
-- Fake call assistance
-- Silent selfie capture
-- Scheduled safety check-ins
-- Emergency notifications through WhatsApp and email
+🔗 [View on GitHub](https://github.com/MahishaKannan/Resumeora)
 
-🔗 [View Project on GitHub](https://github.com/MahishaKannan/abhaya-safety-app)
+### 🛡️ Sahayogini — Women's Safety Platform
+**Focus:** Women Safety · Emergency Response · Community Safety Mapping
 
-### 🍔 NEXTASTRO – Frontend Food Delivery Application
+- Conceptualized a free and anonymous women's safety platform designed to support college students.
+- Focused on emergency response, community-powered safety mapping, health resources and secure evidence storage.
+- Developed the project concept as part of **SMART FEMINA 2.0**, addressing women's safety and accessibility.
 
-A responsive food delivery application built using **HTML5, CSS3, and JavaScript**, featuring:
+🔗 [View on GitHub](https://github.com/MahishaKannan/sahayogini)
 
-- Interactive menu filtering
-- Cart management
-- Checkout simulation
-- Responsive layouts
-- Animations
-- Real-time interface updates
+### More Projects
 
-🔗 [View Project on GitHub](https://github.com/MahishaKannan/FoodDelivery)
+**🛡️ ABHAYA — Women Safety Web Application**  
+One-tap SOS alerts, fake mode, secret code activation, fake call assistance, silent selfie capture, scheduled safety check-ins and emergency notifications through WhatsApp and email.  
+🔗 [View on GitHub](https://github.com/MahishaKannan/abhaya-safety-app)
 
-## ☁️ Experience
+**🍔 NEXTASTRO — Frontend Food Delivery Application**  
+A responsive food delivery app built with HTML5, CSS3 and JavaScript, with menu filtering, cart management, checkout simulation and real-time interface updates.  
+🔗 [View on GitHub](https://github.com/MahishaKannan/FoodDelivery)
 
-### Cloud Computing Intern – BIG-SI-BUCKS Innovation Pvt. Ltd.
+---
 
-Gained hands-on experience with cloud computing fundamentals, including virtual machines, cloud storage, networking, and deployment concepts.
+## 🛠️ Skills
 
-## 🤝 Volunteer Experience
+| Category | Skills |
+|---|---|
+| **Programming Languages** | Python, Java, C, C++ |
+| **Web Development** | HTML5, CSS3, JavaScript |
+| **Database Management** | MySQL, MongoDB, DBMS |
+| **AI & Generative AI** | Generative AI, Prompt Engineering, Google Gemini API |
+| **Cloud Computing** | Cloud Fundamentals, Amazon Web Services (AWS) |
+| **Developer Tools** | Git, GitHub, VS Code |
+| **Core Concepts** | Object-Oriented Programming (OOP), Data Structures |
+| **Soft Skills** | Communication, Leadership, Teamwork, Problem Solving |
 
-### Non-Formal English Club – St. Joseph's College of Engineering
+---
 
-Actively volunteered in the college's Non-Formal English Club and participated in activities supporting communication, teamwork, and English language development.
+## 🎓 Education
 
-## 🏆 Achievements
+| Institution | Programme | Years | Score |
+|---|---|---|---|
+| **St. Joseph's College of Engineering, Chennai** | B.Tech in Information Technology | 2025 – 2029 | **CGPA: 9.20** |
+| **Sri Sakthi Vinayagar Matric Hr. Sec. School, Theni** | Higher Secondary Education | 2023 – 2025 | **Percentage: 95%** |
 
-- 💡 Solved **1000+ coding problems** on SkillRack
-- 💻 Solved **150+ problems** on LeetCode
-- 🌱 Completed **5+ open-source contributions** on GitHub
+---
 
 ## 📜 Certifications
 
-- Introduction to Business Analysis Using Spreadsheets: Basics – Coursera
-- Cloud Computing – BIG-SI-BUCKS
-- Python for Data Science – NPTEL
-- AWS Academy Graduate – Machine Learning for Natural Language Processing
+- **AWS Academy Graduate — Machine Learning for Natural Language Processing** · AWS Academy
+- **Prompt Engineering** · Infosys Springboard
+- **Principles of Generative AI** · Infosys Springboard
+- **Networking Essentials** · Cisco Networking Academy
+- **Python for Data Science** · NPTEL
+- **Cloud Computing** · BIG-SI-BUCKS Innovation Pvt. Ltd.
+
+---
+
+## 🏆 Achievements & Activities
+
+- 💡 Solved **1000+** problems on SkillRack and **150+** on LeetCode
+- 🌱 Made **5+** open-source contributions on GitHub
+- 🧠 Participated in AI/ML, Cloud Computing and Full-Stack workshops
+- 🤝 Active member and volunteer of the Non-Formal English Club, St. Joseph's College of Engineering
+
+---
 
 ## 🌱 Currently Learning
 
-- Java
-- Data Structures & Algorithms
-- Software Development
-- Cloud Computing
+Java · Data Structures & Algorithms · Software Development · Cloud Computing
 
-## 🤝 Let's Connect
+---
 
-I'm always interested in **learning, building projects, collaborating, and exploring opportunities in technology**.
-```
+**Always happy to learn, build and collaborate. Let's connect!** ✨
